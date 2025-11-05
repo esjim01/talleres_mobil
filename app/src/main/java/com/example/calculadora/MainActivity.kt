@@ -42,7 +42,7 @@ class MainActivity : ComponentActivity() {
 
                     color = MaterialTheme.colorScheme.background
 
-                ) { ImcScreen(viewModel = TODO()) }
+                ) { ImcScreen(viewModel = TODO()) } // informacion
 
             }
 
